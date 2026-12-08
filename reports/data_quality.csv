@@ -1,0 +1,4 @@
+split,rows,missing_price_rows,positive_sales_missing_price,zero_sales_rows,missing_price_pct,zero_sales_pct
+train,56619930,12299413,0,38806531,21.722762638526753,68.53864178214279
+validation,853720,0,0,490103,0.0,57.40793234315701
+test,853720,0,0,480460,0.0,56.27840509769011

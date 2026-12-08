@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.env
+*.pyc
+*.zip
+data/raw/*
+!data/raw/.gitkeep
+data/work/
+artifacts/
+reports/predictions*.csv*

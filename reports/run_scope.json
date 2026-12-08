@@ -1,0 +1,22 @@
+{
+  "run_id": "d8002e7cae744bab813e9f8199ba1358",
+  "profile": "portfolio",
+  "python": "3.12.4",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5",
+  "source_series": 30490,
+  "selected_series": 30490,
+  "items": 3049,
+  "stores": 10,
+  "states": 3,
+  "days": 1913,
+  "source_panel_rows": 58327370,
+  "panel_rows": 58327370,
+  "source_price_rows": 6841121,
+  "settings": {
+    "items": null,
+    "train_days": 180,
+    "rounds": 300,
+    "extended": false
+  }
+}
